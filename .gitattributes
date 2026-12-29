@@ -1,0 +1,9 @@
+# 二进制文件按原样存储，不做换行符转换
+*.exe binary
+*.zip binary
+*.png binary
+*.ico binary
+
+# 文本文件统一换行
+*.txt text
+*.md text
